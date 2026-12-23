@@ -1,0 +1,350 @@
+<!doctype html>
+<html>
+<head>
+    <title>Katalogoa</title>
+</head>
+<style>
+    * { padding: 0; margin: 0; }
+    body {
+        background: #ffffff;
+    }
+    header, nav, main, footer {
+        background: #fd5a5a;
+        border-radius: 15px;
+    }
+
+    .kotxeak div {
+        background: #fd5a5a;
+    }
+
+    body {
+        max-width: 762px;
+        margin: auto;
+        border: 1px solid black;
+    }
+    header {
+        border: 1px solid black;
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+    }
+    nav {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    main {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    footer {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+
+	.kotxeak div {
+		border: 1px solid black;
+        padding: 1.96850393701%;
+	}
+	.kotxeak {
+        float: none;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(10, 1fr);
+        grid-column-gap: 0px;
+        grid-row-gap: 0px;
+    }
+
+    .div1 { grid-area: 1 / 1 / 2 / 3; }
+    .div2 { grid-area: 1 / 3 / 2 / 4; }
+    .div3 { grid-area: 1 / 4 / 2 / 5; }
+    .div4 { grid-area: 2 / 1 / 3 / 3; }
+    .div5 { grid-area: 2 / 3 / 3 / 4; }
+    .div6 { grid-area: 2 / 4 / 3 / 5; }
+    .div7 { grid-area: 3 / 1 / 4 / 3; }
+    .div8 { grid-area: 3 / 3 / 4 / 4; }
+    .div9 { grid-area: 3 / 4 / 4 / 5; }
+    .div10 { grid-area: 4 / 1 / 5 / 3; }
+    .div11 { grid-area: 4 / 3 / 5 / 4; }
+    .div12 { grid-area: 4 / 4 / 5 / 5; }
+    .div13 { grid-area: 5 / 1 / 6 / 3; }
+    .div14 { grid-area: 5 / 3 / 6 / 4; }
+    .div15 { grid-area: 5 / 4 / 6 / 5; }
+    .div16 { grid-area: 6 / 1 / 7 / 3; }
+    .div17 { grid-area: 6 / 3 / 7 / 4; }
+    .div18 { grid-area: 6 / 4 / 7 / 5; }
+    .div19 { grid-area: 7 / 1 / 8 / 3; }
+    .div20 { grid-area: 7 / 3 / 8 / 5; }
+	@media only screen and (max-width: 762px) {
+			.kotxeak {
+				grid-template-columns: repeat(2,1fr);
+				grid-template-rows: none;
+			}
+			.kotxeak > div {
+				grid-area: auto !important;
+			}
+		}
+
+    @media only screen and (max-width: 381px) {
+		.kotxeak {
+			grid-template-columns: 1fr;
+			grid-template-rows: none;
+		}
+		.kotxeak > div {
+			grid-area: auto !important;
+		}
+	}
+		    nav img {
+        width: 90px;
+    }
+    
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+
+    .kotxeak img {
+        border-radius: 15px;
+        object-fit: cover; 
+        width: 150px;
+        border: 1px #000000 solid;
+    }
+
+    header img {
+        border-radius: 10px;
+        object-fit: cover; 
+        width: 200px;
+        border: 1px #000000 solid;
+    }
+    
+        #nabiToggle {
+        display: none;
+    }
+
+    .menu-btn {
+        display: none;
+        cursor: pointer;
+        background: #fd5a5a;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid black;
+    }
+    
+    @media (max-width: 762px) {
+    .menu-btn {
+        display: block;
+        margin: 1.96850393701%;
+        margin-bottom: 0;
+    }
+    #nabigatzailea {
+        display: none;
+    }
+    #nabiToggle:checked + .menu-btn + #nabigatzailea {
+        display: block;
+    }
+    #nabigatzailea ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    }
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+    button {
+            margin-top: 10px;
+            background: #1884f0;
+            color: white;
+            border: none;
+            padding: 5px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+</style>
+
+<body>
+
+<header class="Izenburua">
+    <img src="img/Gure_logo.jpg" alt="APEX Motors-eko logoa">
+    <h1>APEX Motors</h1>
+</header>
+<input type="checkbox" id="nabiToggle">
+<label for="nabiToggle" class="menu-btn">☰ Nabigatzailea</label>
+<nav id="nabigatzailea">
+        <ul id="nabigatzailea">
+        <a href="index.html">
+        <img src="img/home.png">
+        <span>Hasiera</span>
+        </a>
+
+        <a href="katalogoa.html">
+        <img src="img/katalogoa.png">
+        <span>Katalogoa</span>
+        </a>
+
+        <a href="Kontaktua.html">
+        <img src="img/kontaktua.png">
+        <span>Kontaktua</span>
+        </a>
+        </ul>
+    </nav>
+
+<main>
+<section>
+    <p class="path"><a href="index.html">Hasiera</a> &gt; <a href="katalogoa.html">Katalogoa</a> &gt;</p>
+    <h2>Marken katalogoa</h2>
+	
+	<div class="kotxeak">
+
+    <div id="eskaintza1" class="div1">
+        <img src="img/bmw.jpeg"><br>
+        BMW<br>
+        Sortze data: 1916ko martxoak 7 sortu zen BMW<br>
+        Sortzailea: Karl Rapp, Gustav Otto, Franz Josef eta Camilo Castiglioni<br>
+        Kokapena: Alemanian<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza2" class="div2">
+        <img src="img/ferrari.png"><br>
+        Ferrari<br>
+        Sortze data: 1929ko azaroaren 16an sortu zen Ferrari<br>
+        Sortzailea: Enzo Ferrari<br>
+        kokapena: Italian<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza3" class="div3">
+        <img src="img/lamborghini.jpeg"><br>
+        Lamborghini<br>
+        Sortze data: 1963ko mailatzak 7an soru zen Lamborghini<br>
+        Sortzailea: Ferruccio Lamborghini<br>
+        kokapeana: Italian<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza4" class="div4">
+        <img src="img/ford.png"><br>
+        Ford<br>
+        Sortze data: 1903ko ekainaren 16an sortu zen Ford<br>
+        Sortzailea: Henry Ford<br>
+        kokapena: Ameriketan<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza5" class="div5">
+        <img src="img/porsche11.jpeg"><br>
+        Porsche<br>
+        Sortze data: 1931ko apirilaren 25ean sortu zen Porsche<br>
+        Sortzailea: Ferdinand Porsche<br>
+        kokapena: Alemanian<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza6" class="div6">
+        <img src="img/audi11.png"><br>
+        Audi<br>
+        Sortze data: 1909ko uztailaren 16an sortu zen Audi<br>
+        Sortzailea: August Horch<br>
+        kokapena: Alemanian<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza7" class="div7">
+        <img src="img/toyota.png"><br>
+        Toyota<br>
+        Sortze data: 1937ko abuztuaren 28an sortu zen Toyota<br>
+        Sortzailea: Kiichiro Toyoda<br>
+        kokapena: Japonian<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza8" class="div8">
+        <img src="img/hyundai.png"><br>
+        Hyundai<br>
+        Sortze data: 1967ko abenduaren 29an sortu zen Hyundai<br>
+        Sortzailea: Chung Ju-yung<br>
+        kokapena: Hego Korean<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza9" class="div9">
+        <img src="img/corvette.png"><br>
+        Corvette<br>
+        Sortze data: 1953ko ekainaren 30ean sortu zen Corvette<br>
+        Sortzailea: Harley Earl<br>
+        kokapena: Ameriketan<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza10" class="div10">
+        <img src="img/mercedes.jpeg"><br>
+        Mercedes<br>
+        Sortze data: 1926ko ekainaren 28an sortu zen Mercedes<br>
+        Sortzailea: Karl Benz eta Gottlieb Daimler eta Wilhelm Maybach-en laguntzarekin<br>
+        kokapena: Alemanian<br>
+        <a href="BMW.html">Informazio gehiago</a>
+    </div>
+
+    
+
+    </div>
+
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Lea artibai ikastetxea</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="eu">
+<head>
+    <title>Nobedadeak</title>
+</head>
+<style>
+    * { padding: 0; margin: 0; }
+    body {
+        background: #ffffff;
+    }
+    header, nav, main, footer {
+        background: #fd5a5a;
+    }
+
+    .kotxeak div {
+        background: #fd5a5a;
+    }
+
+    body {
+        max-width: 762px;
+        margin: auto;
+        border: 1px solid black;
+    }
+    header {
+        border: 1px solid black;
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+    }
+    nav {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    main {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    footer {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+
+    .kotxeak {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+		    nav img {
+        width: 90px;
+    }
+    
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: hidden;
+        opacity: 1;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #kontaktuLista a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    
+    #kontaktuLista a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+
+    main img {
+        border-radius: 15px;
+        object-fit:cover; 
+        width: 150px;
+        height: 150px;
+        border: 1px #000000 solid;
+    }
+
+    main ul {
+        background: #fd5a5a;
+    }
+    
+    header img {
+        border-radius: 10px;
+        object-fit: cover; 
+        width: 200px;
+        border: 1px #000000 solid;
+    }
+
+    
+    
+
+    .menu-btn {
+        display: none;
+        cursor: pointer;
+        background: #fd5a5a;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid black;
+    }
+    
+    @media (max-width: 762px) {
+    .menu-btn {
+        display: block;
+        margin: 1.96850393701%;
+        margin-bottom: 0;
+    }
+    #nabigatzailea {
+        display: none;
+    }
+    #nabiToggle:checked + .menu-btn + #nabigatzailea {
+        display: block;
+    }
+    #nabigatzailea ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    #nabiToggle {
+        display: none;
+    }
+    }
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+    #nabiToggle {
+        display: none;
+    }
+    button {
+            margin-top: 10px;
+            background: #1884f0;
+            color: white;
+            border: none;
+            padding: 5px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+</style>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="img/Gure_logo.jpg" alt="APEX Motors-eko logoa">
+    </div>
+    <h1>APEX Motors</h1>
+</header>
+<input type="checkbox" id="nabiToggle">
+<label for="nabiToggle" class="menu-btn">☰ Nabigatzailea</label>
+<nav id="nabigatzailea">
+        <ul id="nabigatzailea">
+        <a href="index.html">
+        <img src="img/home.png">
+        <span>Hasiera</span>
+        </a>
+
+        <a href="katalogoa.html">
+        <img src="img/katalogoa.png">
+        <span>Katalogoa</span>
+        </a>
+
+        <a href="Kontaktua.html">
+        <img src="img/kontaktua.png">
+        <span>Kontaktua</span>
+        </a>
+        </ul>
+    </nav>
+
+<main>
+        <p><a href="index.html">Hasiera</a> &gt; <a href="Kontaktua.html">Kontaktua</a> &gt;</p>
+    <section>
+        <h2>Kontaktua</h2>
+        <p>Gurekin kontaktatzeko moduak</p>
+        <ul id="kontaktuLista">
+            <a href="nobedadeak.html">
+            <img src="img/whats.png">
+            <span>Whatsapp</span>
+            </a>
+
+            <a href="Kontaktua.html">
+            <img src="img/gmail.png">
+            <span>Gmail</span>
+            </a>
+
+            <a href="eskaintzak.html">
+            <img src="img/insta.jpeg">
+            <span>Instagram</span>
+            </a>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Lea artibai ikastetxea
+</footer>
+
+<script src="js/index.js"></script>
+</body>
+</html>

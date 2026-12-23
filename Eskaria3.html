@@ -1,0 +1,288 @@
+<!doctype html>
+<html>
+	<head>
+		<title>Eskaria</title>
+		<style>
+	* {padding: 0; padding: 0;}
+    * { padding: 0; margin: 0; }
+    * { padding: 0; margin: 0; }
+    body {
+        background: #ffffff;
+    }
+    header, nav, main, footer {
+        background: #fd5a5a;
+    }
+
+	main img {
+		width: 200px;
+		border: 1px solid black;
+	}
+
+    .kotxeak div {
+        background: #fd5a5a;
+    }
+
+    body {
+        max-width: 762px;
+        margin: auto;
+        border: 1px solid black;
+    }
+    header {
+        border: 1px solid black;
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+    }
+    nav {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    main {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    footer {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+
+	.kotxeak div {
+		border: 1px solid black;
+        padding: 1.96850393701%;
+	}
+
+    .kotxeak {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+		    nav img {
+        width: 90px;
+    }
+    
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+
+    .kotxeak img {
+        border-radius: 15px;
+        object-fit: cover; 
+        width: 150px;
+        border: 1px #000000 solid;
+    }
+
+    #nabiToggle {
+        display: none;
+    }
+
+    .menu-btn {
+        display: none;
+        cursor: pointer;
+        background: #fd5a5a;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid black;
+    }
+
+    
+    header img {
+        border-radius: 10px;
+        object-fit: cover; 
+        width: 200px;
+        border: 1px #000000 solid;
+    }
+
+    @media (max-width: 762px) {
+    .menu-btn {
+        display: block;
+        margin: 1.96850393701%;
+        margin-bottom: 0;
+    }
+    #nabigatzailea {
+        display: none;
+    }
+    #nabiToggle:checked + .menu-btn + #nabigatzailea {
+        display: block;
+    }
+    #nabigatzailea ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    }
+
+    form {
+        border: 1px #000000 solid;
+        width:fit-content;
+        padding: 1.96850393701%;
+        background-color: rgba(255, 255, 255, 0.473);
+    }
+       .menu-btn {
+        display: none;
+        cursor: pointer;
+        background: #fd5a5a;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid black;
+    }
+    
+    @media (max-width: 762px) {
+    .menu-btn {
+        display: block;
+        margin: 1.96850393701%;
+        margin-bottom: 0;
+    }
+    #nabigatzailea {
+        display: none;
+    }
+    #nabiToggle:checked + .menu-btn + #nabigatzailea {
+        display: block;
+    }
+    #nabigatzailea ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    }
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+    #nabiToggle {
+        display: none;
+    }
+    
+    form {
+        width: fit-content;
+    }
+    
+    form img {
+        width:70px
+    }
+    button {
+            margin-top: 10px;
+            background: #1884f0;
+            color: white;
+            border: none;
+            padding: 5px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+		</style>
+	</head>
+	<body>
+		<header class="Izenburua">
+    <img src="img/Gure_logo.jpg" alt="APEX Motors-eko logoa">
+    <h1>APEX Motors</h1>
+</header>
+<input type="checkbox" id="nabiToggle">
+<label for="nabiToggle" class="menu-btn">☰ Nabigatzailea</label>
+<nav id="nabigatzailea">
+        <ul id="nabigatzailea">
+        <a href="index.html">
+        <img src="img/home.png">
+        <span>Hasiera</span>
+        </a>
+
+        <a href="katalogoa.html">
+        <img src="img/katalogoa.png">
+        <span>Katalogoa</span>
+        </a>
+
+        <a href="Kontaktua.html">
+        <img src="img/kontaktua.png">
+        <span>Kontaktua</span>
+        </a>
+        </ul>
+    </nav>
+	<main>
+    <p class="path"><a href="index.html">Hasiera</a> &gt; <a href="Eskaria.html">Eskaria</a> &gt; <a href="Eskaria.html">Ordainketa metodoa</a> &gt;</p>
+		<section>
+    <h1>Eskaria</h1>
+
+    <h2>Ordainketa mota</h2>
+      
+    <form>
+      <div class="ordainketa">
+      <div>
+        <input type="radio" id="txartela" name="ordainketa" value="txartela">
+        <label for="txartela">Kreditu-txartela</label>
+        <div>
+          <img src="img/card.jpeg" alt="Kreditu-txartela logoa">
+        </div>
+      </div>
+
+      <div>
+        <input type="radio" id="paypal" name="ordainketa" value="paypal">
+        <label for="paypal">PayPal</label>
+        <div>
+          <img src="img/paypal.png" alt="PayPal logoa">
+        </div>
+      </div>
+    </div>
+    </form>
+
+   
+    </section>
+     <a href="Eskaria4.html">
+        <button>Hurrengoa</button>
+	<a>
+</main>
+		<footer>
+			<p>&copy; 2026 Lea artibai ikastetxea</p>
+		</footer>
+	</body>
+</html>

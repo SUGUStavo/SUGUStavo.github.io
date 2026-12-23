@@ -1,0 +1,240 @@
+<!doctype html>
+<html>
+	<head>
+		<title>BMW</title>
+		<style>
+			* {padding: 0; padding: 0;}
+	    * { padding: 0; margin: 0; }
+    * { padding: 0; margin: 0; }
+    body {
+        background: #ffffff;
+    }
+    header, nav, main, footer {
+        background: #fd5a5a;
+    }
+
+	main img {
+		width: 200px;
+		border: 1px solid black;
+	}
+
+    .kotxeak div {
+        background: #fd5a5a;
+    }
+
+    body {
+        max-width: 762px;
+        margin: auto;
+        border: 1px solid black;
+    }
+    header {
+        border: 1px solid black;
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+    }
+    nav {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    main {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    footer {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+
+	.kotxeak div {
+		border: 1px solid black;
+        padding: 1.96850393701%;
+	}
+
+    .kotxeak {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+		    nav img {
+        width: 90px;
+    }
+    
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+
+    .kotxeak img {
+        border-radius: 15px;
+        object-fit: cover; 
+        width: 150px;
+        border: 1px #000000 solid;
+    }
+
+    #nabiToggle {
+        display: none;
+    }
+
+    .menu-btn {
+        display: none;
+        cursor: pointer;
+        background: #fd5a5a;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid black;
+    }
+
+    
+    header img {
+        border-radius: 10px;
+        object-fit: cover; 
+        width: 200px;
+        border: 1px #000000 solid;
+    }
+
+    .menu-btn {
+        display: none;
+        cursor: pointer;
+        background: #fd5a5a;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid black;
+    }
+    
+    @media (max-width: 762px) {
+    .menu-btn {
+        display: block;
+        margin: 1.96850393701%;
+        margin-bottom: 0;
+    }
+    #nabigatzailea {
+        display: none;
+    }
+    #nabiToggle:checked + .menu-btn + #nabigatzailea {
+        display: block;
+    }
+    #nabigatzailea ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    }
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+    button {
+            margin-top: 10px;
+            background: #1884f0;
+            color: white;
+            border: none;
+            padding: 5px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+    
+		</style>
+	</head>
+	<body>
+		<header class="Izenburua">
+    <img src="img/Gure_logo.jpg" alt="APEX Motors-eko logoa">
+    <h1>APEX Motors</h1>
+</header>
+<input type="checkbox" id="nabiToggle">
+<label for="nabiToggle" class="menu-btn">☰ Nabigatzailea</label>
+<nav id="nabigatzailea">
+        <ul id="nabigatzailea">
+        <a href="index.html">
+        <img src="img/home.png">
+        <span>Hasiera</span>
+        </a>
+
+        <a href="katalogoa.html">
+        <img src="img/katalogoa.png">
+        <span>Katalogoa</span>
+        </a>
+
+        <a href="Kontaktua.html">
+        <img src="img/kontaktua.png">
+        <span>Kontaktua</span>
+        </a>
+        </ul>
+    </nav>
+		<main>
+			<p><a href="index.html">Hasiera</a> &gt; <a href="katalogoa.html">Katalogoa</a> &gt; <a href="BMW.html">BMW</a> &gt;</p>
+			<h2>BMW edo Bayerische Motoren Werke alemanieraz</h2>
+			<img src="img/bmw.jpeg" alt="BMWren logoa">
+			<p>BMW, 1916an sortu zen eta bere egoitza nagusia Munichen (Bavaria, Alemania) dago, BMW dorre ezagunean. Mundu mailako erreferentea da gama altuko ibilgailuen salmentan, kirol-izaeragatik, berrikuntza teknologikoagatik eta diseinuagatik nabarmenduz. Gainera, Mini eta Rolls-Royce marken jabea da.</p>
+			<p>Kotxe batzuk:</p>
+			<ul>
+				<li><a href="BMW_M3_G80.html">BMW M3 G80</a></li>
+				<li><a href="BMW_M3_G80.html">BMW M4 G82</a></li>
+				<li><a href="BMW_M3_G80.html">BMW X5</a></li>
+				<li><a href="BMW_M3_G80.html">BMW X3</a></li>
+				<li><a href="BMW_M3_G80.html">BMW 3 Series</a></li>
+				<li><a href="BMW_M3_G80.html">BMW 5 Series</a></li>
+				<li><a href="BMW_M3_G80.html">BMW 7 Series</a></li>
+				<li><a href="BMW_M3_G80.html">BMW M3 E36</a></li>
+				<li><a href="BMW_M3_G80.html">BMW i8</a></li>
+				<li><a href="BMW_M3_G80.html">BMW M2</a></li>
+				<li><a href="BMW_M3_G80.html">BMW M3 E46</a></li>
+			</ul>
+		</main>
+		<footer>
+			<p>&copy; 2026 Lea artibai ikastetxea</p>
+		</footer>
+	</body>
+</html>

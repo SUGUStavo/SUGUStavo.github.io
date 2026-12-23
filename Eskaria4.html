@@ -1,0 +1,288 @@
+
+<!doctype html>
+<html>
+    <head>
+        <title>Eskaria</title>
+
+        <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            background: #ffffff;
+            max-width: 762px;
+            margin: auto;
+            border: 1px solid black;
+        }
+
+        header, nav, main, footer {
+            background: #fd5a5a;
+        }
+
+        header {
+            border: 1px solid black;
+            margin: 1.96850393701%;
+            padding: 1.96850393701%;
+            width: 91.8635170604%;
+        }
+
+        nav {
+            margin: 1.96850393701%;
+            padding: 1.96850393701%;
+            width: 91.8635170604%;
+            border: 1px solid black;
+        }
+
+        main {
+            margin: 1.96850393701%;
+            padding: 1.96850393701%;
+            width: 91.8635170604%;
+            border: 1px solid black;
+            background: #fd5a5a;
+        }
+
+        footer {
+            margin: 1.96850393701%;
+            padding: 1.96850393701%;
+            width: 91.8635170604%;
+            border: 1px solid black;
+        }
+
+        header img {
+            border-radius: 10px;
+            object-fit: cover;
+            width: 200px;
+            border: 1px solid black;
+        }
+
+        nav img {
+            width: 90px;
+        }
+
+        #nabigatzailea a {
+            position: relative;
+            display: inline-block;
+        }
+
+        #nabigatzailea a span {
+            position: absolute;
+            bottom: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #fff;
+            padding: 2px 6px;
+            border: 1px solid #000;
+            border-radius: 4px;
+            white-space: nowrap;
+            font-size: 14px;
+            visibility: hidden;
+            opacity: 0;
+            transition: 0.2s ease;
+        }
+
+        #nabigatzailea a:hover span {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        #nabiToggle {
+            display: none;
+        }
+
+        .menu-btn {
+            display: none;
+            cursor: pointer;
+            background: #fd5a5a;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid black;
+        }
+
+        
+        form {
+            border: 1px solid #000000;
+            width: 250px;
+            padding: 10px;
+            background-color: #fd5a5a;
+        }
+
+        .ordainketa {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .ordainketa div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .ordainketa label {
+            text-align: right;
+            margin-right: 10px;
+        }
+
+        .ordainketa input,
+        .ordainketa select {
+            width: 100px;
+            box-sizing: border-box;
+        }
+
+        .ordainketa .cvc input {
+            width: 30px;
+        }
+
+        .ordainketa .data select {
+            width: 45px;
+        }
+
+        button {
+            margin-top: 10px;
+            background: #1884f0;
+            color: white;
+            border: none;
+            padding: 5px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 762px) {
+            .menu-btn {
+                display: block;
+                margin: 1.96850393701%;
+                margin-bottom: 0;
+            }
+
+            #nabigatzailea {
+                display: none;
+            }
+
+            #nabiToggle:checked + .menu-btn + #nabigatzailea {
+                display: block;
+            }
+
+            #nabigatzailea ul {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                align-items: center;
+            }
+        }
+        
+
+        </style>
+    </head>
+
+    <body>
+
+        <header class="Izenburua">
+            <img src="img/Gure_logo.jpg" alt="APEX Motors-eko logoa">
+            <h1>APEX Motors</h1>
+        </header>
+
+        <input type="checkbox" id="nabiToggle">
+
+        <label for="nabiToggle" class="menu-btn">
+            ☰ Nabigatzailea
+        </label>
+
+        <nav id="nabigatzailea">
+            <ul>
+                <a href="index.html">
+                    <img src="img/home.png">
+                    <span>Hasiera</span>
+                </a>
+
+                <a href="katalogoa.html">
+                    <img src="img/katalogoa.png">
+                    <span>Katalogoa</span>
+                </a>
+
+                <a href="Kontaktua.html">
+                    <img src="img/kontaktua.png">
+                    <span>Kontaktua</span>
+                </a>
+            </ul>
+        </nav>
+
+        <main>
+
+            <p class="path">
+                <a href="index.html">Hasiera</a> &gt;
+                <a href="Eskaria.html">Eskaria</a> &gt;
+                <a href="Eskaria4.html">Ordainketa</a> &gt;
+            </p>
+
+            <section>
+
+                <h1>Eskaria</h1><br>
+                <h2>Kreditu-txartelaren datuak</h2>
+                <br>
+                <form>
+                    <div class="ordainketa">
+                        <div>
+                            <label for="mota">Mota:</label>
+                            <select id="mota" name="mota">
+                                <option>Visa</option>
+                                <option>Mastercard</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="titularra">Titularra:</label>
+                              <input type="text" id="titularra" name="titularra">
+                        </div>
+                        <div>
+                            <label for="zenbakia">Zenbakia:</label>
+
+                            <input type="text" id="zenbakia" name="zenbakia">
+                        </div>
+                        <div class="data">
+                            <label for="hilabetea">Iraungitze-data (hh/uu):</label>
+                            <div>
+                                <select id="hilabetea" name="hilabetea">
+                                    <option>01</option>
+                                    <option>02</option>
+                                    <option>03</option>
+                                    <option>04</option>
+                                    <option>05</option>
+                                    <option>06</option>
+                                    <option>07</option>
+                                    <option>08</option>
+                                    <option>09</option>
+                                    <option>10</option>
+                                    <option>11</option>
+                                    <option>12</option>
+                                </select>
+                                <select name="urtea">
+                                    <option>2020</option>
+                                    <option>2027</option>
+                                    <option>2028</option>
+                                    <option>2029</option>
+                                    <option>2030</option>
+                                    <option>2031</option>
+                                    <option>2032</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="cvc">
+                            <label for="cvc">CVC:</label>
+                            <input type="text" id="cvc" name="cvc">
+                        </div>
+                    </div>
+                </form>
+                
+                <button type="submit">Eskaria bidali</button>
+                <a href="Eskaria5.html">
+                    <button>Hurrengoa</button>
+                </a>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Lea artibai ikastetxea</p>
+        </footer>
+    </body>
+</html>
