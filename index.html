@@ -1,0 +1,362 @@
+<!doctype html>
+<html>
+<head>
+    <title>Hasiera</title>
+</head>
+<style>
+    * { padding: 0; margin: 0; }
+
+    h1 {
+        font-size: xx-large;
+    }
+
+    header, nav, main, footer {
+        background: #fd5a5a;
+    padding: 1.96850393701%;
+    }
+
+    .klasikoak_eta_lazterketakoak {
+        border: 1px solid black;
+    }
+
+    .klasikoak_eta_lazterketakoak div {
+        background: #fd5a5a;
+    }
+
+    .Kirol_autoak {
+        border: 1px solid black;
+    }
+
+    .Kirol_autoak div {
+        background: #fd5a5a;
+    }
+
+    .SUV_eta_4x4-ak {
+        border: 1px solid black;
+    }
+    
+    .SUV_eta_4x4-ak div{
+        background: #fd5a5a;
+    }
+
+    body {
+        max-width: 762px;
+        margin: auto;
+        border: 1px solid black;
+        background: #ffffff;
+    }
+    header {
+        border: 1px solid black;
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+    }
+    nav {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    nav img{
+        width: 90px;
+    }
+    main {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+    footer {
+        margin: 1.96850393701%;
+        padding: 1.96850393701%;
+        width: 91.8635170604%;
+        border: 1px solid black;
+    }
+
+	.kotxeak div {
+		border: 1px solid black;
+        padding: 1.96850393701%;
+        border-radius: 10px;
+        margin: 2%;
+	}
+
+    #nabigatzailea a {
+        position: relative;
+        display: inline-block;
+    }
+
+    #nabigatzailea a span {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #fff;
+        padding: 2px 6px;
+        border: 1px solid #000;
+        border-radius: 4px;
+        white-space: nowrap;
+        font-size: 14px;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.2s ease;
+    }
+
+    #nabigatzailea a:hover span {
+        visibility: visible;
+        opacity: 1;
+    }
+
+    .kotxeak img {
+        border-radius: 10px;
+        object-fit: cover; 
+        width: 100px;
+        border: 1px #000000 solid;
+    }
+    
+    header img {
+        border-radius: 10px;
+        object-fit: cover; 
+        width: 200px;
+        border: 1px #000000 solid;
+    }
+
+    .kotxeak div {
+        width: auto;
+    }
+
+    main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    }
+
+    .kirol_autoak{
+        grid-column: 2/4;
+    }
+
+    .kirol_autoak img {
+        width: 140px;
+    }
+
+    @media (max-width: 762px) {
+        main {
+            grid-template-columns: repeat(4, 1fr);
+        }
+        .kirol_autoak{
+            grid-column: 1/5;
+        }
+        .SUV_eta_4x4-ak {
+            grid-column: 1/1;
+        }
+        .klasikoak_eta_lazterketakoak {
+            grid-column: 2/5;
+        }
+    }
+
+    @media (max-width: 381px) {
+        main {
+            grid-template-columns: 1fr;
+        }
+        .kirol_autoak{
+            grid-column: 1/5
+        }
+        .SUV_eta_4x4-ak {
+            grid-column: 1/5;
+        }
+        .klasikoak_eta_lazterketakoak {
+            grid-column: 1/5;
+        }
+    }
+
+    #nabiToggle {
+        display: none;
+    }
+
+    .menu-btn {
+        display: none;
+        cursor: pointer;
+        background: #fd5a5a;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid black;
+    }
+    
+    @media (max-width: 762px) {
+    .menu-btn {
+        display: block;
+        margin: 1.96850393701%;
+        margin-bottom: 0;
+    }
+    #nabigatzailea {
+        display: none;
+    }
+    #nabiToggle:checked + .menu-btn + #nabigatzailea {
+        display: block;
+    }
+    #nabigatzailea ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    }
+    
+
+    
+</style>
+
+<body>
+
+<header class="Izenburua">
+    <img src="img/Gure_logo.jpg" alt="APEX Motors-eko logoa">
+    <h1>APEX Motors</h1>
+</header>
+<input type="checkbox" id="nabiToggle">
+<label for="nabiToggle" class="menu-btn">☰ Nabigatzailea</label>
+<nav id="nabigatzailea">
+        <ul id="nabigatzailea">
+        <a href="index.html">
+        <img src="img/home.png">
+        <span>Hasiera</span>
+        </a>
+
+        <a href="katalogoa.html">
+        <img src="img/katalogoa.png">
+        <span>Katalogoa</span>
+        </a>
+
+        <a href="Kontaktua.html">
+        <img src="img/kontaktua.png">
+        <span>Kontaktua</span>
+        </a>
+        </ul>
+    </nav>
+<main class="kotxeak">
+    <section class="Kirol_autoak">
+    <h2>Kirol-autoak</h2>
+
+    <div id="eskaintza1" class="div1">
+        <img src="img/13_120X90.JPG"><br>
+        Ferrari<br>
+        SF90<br>
+        Egoera: berria<br>
+        Deskribapena: Ferrari SF90 Stradale, potentzia eta teknologia hibridoa uztartzen dituen superautoa.
+        Salneurria: 497800.0 €
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza2" class="div2">
+        <img src="img/5_120X90.JPG"><br>
+        Porsche<br>
+        GT3 RS<br>
+        Egoera: berria<br>
+        Deskribapena: Porsche 911 GT3 RS, zirkuiturako diseinatutako kirol-auto azkarra.
+        Salneurria: 212323.2 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza3" class="div3">
+        <img src="img/14_120X90.JPG"><br>
+        Ferrari<br>
+        812 Superfast<br>
+        Egoera: berria<br>
+        Deskribapena: Ferrari 812 Superfast, V12 motor indartsua duen superauto italiarra.
+        Salneurria: 305100.0 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza4" class="div4">
+        <img src="img/15_120X90.JPG"><br>
+        Ferrari<br>
+        488 Pista<br>
+        Egoera: berria<br>
+        Deskribapena: Ferrari 480 Pista, diseinu aerodinamikoa eta kirol-errendimendu handia dituen autoa.
+        Salneurria: 389600.0 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+
+
+
+
+
+    </section>
+
+    <section class="SUV_eta_4x4-ak">
+    <h2>SUV eta 4x4-ak</h2>
+
+    <div id="eskaintza11" class="div11">
+        <img src="img/9_120X90.JPG"><br>
+       Lamborghini<br>
+        Urus<br>
+        Egoera: berria<br>
+        Deskribapena: Lamborghini Urus, luxuzko SUV kirolaria eta diseinu ikusgarrikoa.
+        Salneurria: 226011.6 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza12" class="div12">
+        <img src="img/10_120X90.JPG"><br>
+        Ford<br>
+        Raptor F150<br>
+        Egoera: berria<br>
+        Deskribapena: Ford F-150 Raptor, lur malkartsuetan ibiltzeko diseinatutako pick-up indartsua.
+        Salneurria: 87300.0 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza13" class="div13">
+        <img src="img/17_120X90.JPG"><br>
+        Mercedes-Benz<br>
+        G-Class<br>
+        Egoera: berria<br>
+        Deskribapena: Mercedes-Benz G-Class, luxuzko 4x4 sendoa eta errepidetik kanpo ibiltzeko aproposa.
+        Salneurria: 132326.3 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+
+    
+
+    </section>
+
+    <section class="klasikoak_eta_lazterketakoak">
+    <h2>Klasikoak eta lazterketakoak</h2>
+    <div id="eskaintza20" class="div20">
+        <img src="img/8_120X90.JPG"><br>
+        Audi<br>
+        Sport Quattro S1 Competition<br>
+        Egoera: berria<br>
+        Deskribapena: Audi Sport Quattro S1 Competition, rally-auto indartsu eta mitikoa.
+        Salneurria: 2000000.0 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+    
+    <div id="eskaintza17" class="div17">
+        <img src="img/16_120X90.JPG"><br>
+        Ferrari<br>
+        F40<br>
+        Egoera: Erabilia<br>
+        Deskribapena: Ferrari F40, diseinu ikonikoa duen Ferrari klasiko eta kirolaria.
+        Salneurria: 2000000.0 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+
+    <div id="eskaintza2" class="div2">
+        <img src="img/1_120X90.JPG"><br>
+        BMW<br>
+        M3 E36<br>
+        Egoera: berria<br>
+        Deskribapena: Kirol-auto klasikoa, diseinu dotorearekin.
+        Salneurria: 35000.0 € 
+        <br><a href="BMW_M3_G80.html">Informazio gehiago</a>
+    </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Lea artibai ikastetxea</p>
+</footer>
+
+</body>
+</html>
